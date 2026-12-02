@@ -843,6 +843,16 @@ footer#footer {
 }
 
 
+// 404 page: separate the "read more" post cards from the blog CTA below them
+.error-content + .read-more-wrap {
+	padding-bottom: 80px;
+
+	@media screen and (max-width: 768px) {
+		padding-bottom: 50px;
+	}
+}
+
+
 // Post prev/next navigation
 .post-nav {
 	display: flex;
